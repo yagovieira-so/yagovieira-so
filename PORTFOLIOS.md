@@ -6,6 +6,12 @@
 
 [← Voltar ao perfil](https://github.com/yagovieira-so)
 
+### RoyalMind
+
+Plataforma de xadrez online desenvolvida com Python, Flask, SQLite e JavaScript. O RoyalMind tem treino contra o computador em quatro níveis, salas por código, filas casual e ranqueada com placares separados e torneios por convite.
+
+<img src="./assets/royalmind.png" alt="Página inicial do RoyalMind com um cavalo de xadrez sobre fundo preto" width="720" />
+
 ### Projetos e exercícios
 
 - **[Jogo da Memória](https://github.com/yagovieira-so/Jogo-da-memoria)** — jogo da memória criado em C#.
