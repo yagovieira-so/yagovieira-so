@@ -34,7 +34,4 @@ Plataforma de xadrez online com treino contra o computador, salas privadas por c
   </a>
 </p>
 
-- **[Jogo da Memória](https://github.com/yagovieira-so/Jogo-da-memoria)** — jogo da memória em C#.
-- **[Calculadora Senac](https://github.com/yagovieira-so/calculadora-senac)** — exercício de interface desktop em C# com Windows Forms.
-
-[Ver todos os repositórios públicos](https://github.com/yagovieira-so?tab=repositories)
+[Ver repositórios de 2025 em diante](https://github.com/search?q=user%3Ayagovieira-so+is%3Apublic+created%3A%3E%3D2025-01-01&type=repositories)

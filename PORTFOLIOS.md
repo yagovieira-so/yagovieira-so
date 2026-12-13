@@ -12,14 +12,9 @@ Plataforma de xadrez online desenvolvida com Python, Flask, SQLite e JavaScript.
 
 <img src="./assets/royalmind.png" alt="Página inicial do RoyalMind com um cavalo de xadrez sobre fundo preto" width="720" />
 
-### Projetos e exercícios
-
-- **[Jogo da Memória](https://github.com/yagovieira-so/Jogo-da-memoria)** — jogo da memória criado em C#.
-- **[Calculadora Senac](https://github.com/yagovieira-so/calculadora-senac)** — calculadora em C# com Windows Forms, desenvolvida como exercício de interface desktop.
-
 ### Forks
 
 - **[CampusHUB](https://github.com/yagovieira-so/CampusHUB)** — fork de um sistema de gestão de ativos de TI para universidades.
 - **[UniMob](https://github.com/yagovieira-so/unimob)** — fork de uma proposta de interface para o aplicativo DF no Ponto.
 
-[Explorar todos os repositórios públicos →](https://github.com/yagovieira-so?tab=repositories)
+[Ver repositórios de 2025 em diante](https://github.com/search?q=user%3Ayagovieira-so+is%3Apublic+created%3A%3E%3D2025-01-01&type=repositories)
